@@ -119,7 +119,13 @@ section{padding:clamp(3.5rem,8vw,6.5rem) var(--lado)}
 details{margin-top:2.2rem;border-top:1px solid var(--linea);padding-top:1.1rem}
 summary{cursor:pointer}
 details p{margin-top:.7rem;font-size:1rem}
-footer{padding:1.6rem var(--lado);background:var(--tinta);color:#fff;font-size:1rem}
+footer{padding:clamp(2.5rem,5vw,4rem) var(--lado) 1.8rem;background:var(--tinta);color:#fff;font-size:1rem}
+footer h2{font-size:1.6rem}
+.redes{list-style:none;padding:0;margin:1.2rem 0 2.4rem;display:flex;flex-wrap:wrap;gap:.75rem}
+.redes a{display:flex;align-items:center;gap:.6rem;min-height:3rem;padding:.6rem 1.1rem;border:1px solid #7F90C4;border-radius:.4rem;font-size:1.125rem;text-decoration:none}
+.redes a:hover{background:#fff;color:var(--tinta)}
+.redes svg{width:1.35rem;height:1.35rem;fill:currentColor;flex:none}
+footer :focus-visible{outline-color:#fff}
 
 @media (max-width:900px){
   .portada,.calculadora,.sobre,.servicios dl>div{grid-template-columns:minmax(0,1fr)}
@@ -127,6 +133,7 @@ footer{padding:1.6rem var(--lado);background:var(--tinta);color:#fff;font-size:1
 }
 @media (max-width:560px){
   .barra nav{gap:1rem}
+  .redes{display:grid;grid-template-columns:1fr 1fr}
   .barra nav a:not(:last-child){display:none}
   .planilla th,.planilla td{padding:.5rem .55rem}
 }
