@@ -113,6 +113,7 @@
       decir("Abrí WhatsApp con tu consulta escrita. Solo falta que aprietes enviar. Si no se abrió:", "bien", enlaceWhatsApp());
       return;
     }
+    if (dato("sitio")) { decir("Consulta enviada.", "bien"); return; } // robot: no se envía
     var boton = f.querySelector("button[type=submit]"), q = new URLSearchParams(location.search);
     var cuerpo = new URLSearchParams({
       nombre: dato("nombre"), negocio: dato("negocio"), contacto: dato("contacto"), tarea: dato("tarea"),
@@ -121,11 +122,15 @@
     });
     boton.disabled = true; decir("Enviando la consulta.", "");
     try {
-      var r = await fetch(window.CONFIG.destino, { method: "POST", body: cuerpo });
-      var j = await r.json(); // si no responde JSON, no se da por recibida
-      if (!r.ok || j.ok === false) throw new Error("rechazada");
-      $("estado-fila").textContent = "Recibida"; $("estado-fila").parentNode.className = "lista";
-      decir("Consulta recibida. Te respondo al contacto que dejaste.", "bien");
+      // Airtable recibe el envío, pero no deja leer su respuesta desde otra web.
+      var ciego = window.CONFIG.destino.indexOf("https://hooks.airtable.com/") === 0;
+      var r = await fetch(window.CONFIG.destino, { method: "POST", body: cuerpo, mode: ciego ? "no-cors" : "cors" });
+      if (!ciego) {
+        var j = await r.json(); // si no responde JSON, no se da por recibida
+        if (!r.ok || j.ok === false) throw new Error("rechazada");
+      }
+      $("estado-fila").textContent = "Enviada"; $("estado-fila").parentNode.className = "lista";
+      decir("Consulta enviada. Te respondo al contacto que dejaste. Si es urgente:", "bien", enlaceWhatsApp());
       f.reset();
     } catch (e) {
       decir("La consulta no se pudo guardar. Tus datos siguen en el formulario.", "mal", enlaceWhatsApp());
