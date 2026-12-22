@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kevin Agüi Manera, automatización e IA para pymes</title>
+<meta name="description" content="Automatizo consultas, planillas y seguimientos con n8n, Zapier, Google Sheets, Airtable e inteligencia artificial. Córdoba, Argentina.">
+<meta property="og:title" content="Las consultas de tu negocio, ordenadas solas">
+<meta property="og:description" content="Automatización con n8n y Zapier, bases en Sheets y Airtable, asistentes con IA y ciencia de datos para pymes.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta name="theme-color" content="#EAF1FF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2310245C'/%3E%3Crect x='6' y='13' width='20' height='7' fill='%23FF7F1F'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Familjen+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+
+<header class="barra">
+  <a class="marca" href="#inicio">Kevin Agüi Manera</a>
+  <nav aria-label="Secciones">
+    <a href="#servicios">Qué hago</a>
+    <a href="#trabajos">Trabajos</a>
+    <a class="boton" href="#contacto">Contame tu caso</a>
+  </nav>
+</header>
+
+<main id="contenido">
+
+<section class="portada" id="inicio">
+  <div class="portada-texto">
+    <h1>Las consultas de tu negocio, ordenadas solas</h1>
+    <p class="bajada">Conecto tu WhatsApp, tus formularios y tus planillas para que nadie tenga que copiar datos a mano. Trabajo con pymes, estudios y comercios desde Córdoba, Argentina.</p>
+    <p class="acciones">
+      <a class="boton" href="#contacto">Contame tu caso</a>
+      <a class="enlace" href="#calculadora">Calcular el tiempo que se va</a>
+    </p>
+  </div>
+
+  <div class="demo" aria-labelledby="demo-titulo">
+    <h2 id="demo-titulo">Elegí un rubro y mirá qué pasa con una consulta</h2>
+    <div class="rubros" role="group" aria-label="Rubro del ejemplo">
+      <button type="button" data-rubro="estudio" aria-pressed="true">Estudio contable</button>
+      <button type="button" data-rubro="salud" aria-pressed="false">Consultorio</button>
+      <button type="button" data-rubro="inmo" aria-pressed="false">Inmobiliaria</button>
+      <button type="button" data-rubro="comercio" aria-pressed="false">Comercio</button>
+    </div>
+    <div class="chat" id="chat" aria-live="polite"></div>
+    <div class="planilla-marco">
+      <table class="planilla">
+        <caption>Lo que queda en tu planilla</caption>
+        <thead><tr id="demo-cabeza"></tr></thead>
+        <tbody><tr id="demo-fila"></tr></tbody>
+      </table>
+    </div>
+    <p class="nota">Ejemplo con datos ficticios.</p>
+  </div>
+</section>
+
+<section class="calculadora" id="calculadora" aria-labelledby="calc-titulo">
+  <div>
+    <h2 id="calc-titulo">¿Cuánto tiempo se va en responder lo mismo?</h2>
+    <p>Mové los controles con los números de tu negocio.</p>
+    <div class="control">
+      <label for="c-consultas">Consultas o cargas de datos por día</label>
+      <output id="o-consultas" for="c-consultas">20</output>
+      <input type="range" id="c-consultas" min="1" max="100" value="20">
+    </div>
+    <div class="control">
+      <label for="c-minutos">Minutos que lleva cada una</label>
+      <output id="o-minutos" for="c-minutos">4</output>
+      <input type="range" id="c-minutos" min="1" max="20" value="4">
+    </div>
+    <div class="control">
+      <label for="c-dias">Días de trabajo por semana</label>
+      <output id="o-dias" for="c-dias">5</output>
+      <input type="range" id="c-dias" min="1" max="7" value="5">
+    </div>
+  </div>
+  <div class="resultado">
+    <p><strong id="r-horas">29 horas</strong> por mes</p>
+    <p id="r-detalle">Es el tiempo que hoy se dedica a esa tarea. No todo se puede automatizar: en la llamada vemos qué parte sí.</p>
+    <a class="boton" href="#contacto" id="r-llevar">Consultar con este número</a>
+  </div>
+</section>
+
+<section class="servicios" id="servicios" aria-labelledby="serv-titulo">
+  <h2 id="serv-titulo">Qué puedo hacer por tu negocio</h2>
+  <dl>
+    <div>
+      <dt>Conectar tus herramientas</dt>
+      <dd><p>Lo que llega por WhatsApp, un formulario, el correo o Meta Ads pasa solo a donde lo necesitás, con aviso a la persona que corresponde.</p>
+      <p class="con">Con n8n, Zapier y Make</p></dd>
+    </div>
+    <div>
+      <dt>Ordenar tus datos</dt>
+      <dd><p>Una base simple que tu equipo entiende: clientes, turnos, pedidos o vencimientos, con recordatorios automáticos.</p>
+      <p class="con">Con Google Sheets, Airtable y HubSpot</p></dd>
+    </div>
+    <div>
+      <dt>Sumar un asistente con IA</dt>
+      <dd><p>Responde consultas frecuentes o busca en tus propios documentos, y te pasa la conversación cuando hace falta una persona.</p>
+      <p class="con">Con Claude, OpenAI y Gemini</p></dd>
+    </div>
+    <div>
+      <dt>Entender tus números</dt>
+      <dd><p>Tableros para ver ventas y gestión de un vistazo, y modelos que ayudan a estimar o clasificar cuando hay datos suficientes.</p>
+      <p class="con">Con Python, SQL, Looker Studio y Power BI</p></dd>
+    </div>
+  </dl>
+</section>
+
+<section class="trabajos" id="trabajos" aria-labelledby="trab-titulo">
+  <h2 id="trab-titulo">Trabajos y proyectos</h2>
+  <article class="principal">
+    <h3>Asistentes que consultan miles de normas</h3>
+    <p>Para una firma contable de Perú armé tres asistentes que responden consultas tributarias, contables y laborales. Buscan en miles de documentos oficiales guardados en Google Drive, y la base se actualiza sola todos los meses.</p>
+    <p class="con">OpenAI Agent Builder, n8n y Google Drive</p>
+  </article>
+  <div class="otros">
+    <article>
+      <h3>Preguntarle a los datos en castellano</h3>
+      <p>Un agente que convierte una pregunta escrita en lenguaje común en una consulta a la base financiera de una empresa.</p>
+      <p class="con">Vertex AI, Cloud Functions y BigQuery</p>
+    </article>
+    <article>
+      <h3>Análisis de documentos PDF</h3>
+      <p>Subís un archivo y una automatización extrae el texto y lo analiza con IA.</p>
+      <p class="con">Next.js, n8n y OpenAI. <a href="https://github.com/KevinMarcos26/pdf-analyzer-ai">Ver el código</a></p>
+    </article>
+    <article>
+      <h3>Predicción de supervivencia de pacientes</h3>
+      <p>Proyecto de formación: un modelo que clasifica casos a partir de datos clínicos, evaluado sobre 6.930 registros de prueba.</p>
+      <p class="con">Python y XGBoost. <a href="https://github.com/KevinMarcos26/DataScience-Bootcamp-2023-AI-Planet">Ver el código</a></p>
+    </article>
+  </div>
+</section>
+
+<section class="proceso" aria-labelledby="proc-titulo">
+  <h2 id="proc-titulo">Cómo empezamos</h2>
+  <ol>
+    <li><h3>Hablamos 20 minutos</h3><p>Me contás qué tarea te consume más tiempo. No tiene costo.</p></li>
+    <li><h3>Te propongo un primer paso</h3><p>Una sola mejora, con alcance y precio definidos antes de arrancar.</p></li>
+    <li><h3>Lo ponemos a funcionar</h3><p>Lo probamos con casos reales de tu negocio y le muestro a tu equipo cómo usarlo.</p></li>
+  </ol>
+</section>
+
+<section class="sobre" aria-labelledby="sobre-titulo">
+  <img src="kevin.webp" width="660" height="724" alt="Kevin Agüi Manera, de traje azul y corbata lila" loading="lazy">
+  <div>
+    <h2 id="sobre-titulo">Quién soy</h2>
+    <p>Soy Kevin, consultor en automatización e inteligencia artificial. Fui tres años analista de datos y automatizaciones en Desafío Latam, y desde 2026 trabajo con empresas y agencias de Argentina, España y Perú.</p>
+    <p>También soy abogado, especializado en Derecho Informático. Por eso cuido desde el principio qué datos personales se guardan, para qué y quién los ve.</p>
+    <p>Me formé en Ciencia de Datos e IA en el ISPC y la Universidad de Tokio, y en Gobierno de Datos en la UBA.</p>
+    <p><a href="https://www.linkedin.com/in/kevin-marcos-ag%C3%BCi-manera-392aa9170/">LinkedIn</a> y <a href="https://github.com/KevinMarcos26">GitHub</a></p>
+  </div>
+</section>
+
+<section class="contacto" id="contacto" aria-labelledby="cont-titulo">
+  <h2 id="cont-titulo">Contame qué tarea te gustaría sacarte de encima</h2>
+  <p>Completá el formulario y mirá la planilla: así se ordenarían también las consultas de tu negocio.</p>
+
+  <div class="planilla-marco">
+    <table class="planilla propia">
+      <caption>Tu consulta, en vivo</caption>
+      <thead><tr><th scope="col">Nombre</th><th scope="col">Negocio</th><th scope="col">Contacto</th><th scope="col">Tarea</th><th scope="col">Estado</th></tr></thead>
+      <tbody><tr>
+        <td data-de="nombre"></td><td data-de="negocio"></td><td data-de="contacto"></td><td data-de="tarea"></td><td id="estado-fila">Escribiendo</td>
+      </tr></tbody>
+    </table>
+  </div>
+
+  <form id="formulario" novalidate>
+    <div class="campo"><label for="nombre">Tu nombre</label><input id="nombre" name="nombre" autocomplete="name" maxlength="80" required><p class="error" id="e-nombre"></p></div>
+    <div class="campo"><label for="negocio">Tu negocio o rubro</label><input id="negocio" name="negocio" autocomplete="organization" maxlength="120"></div>
+    <div class="campo"><label for="contacto-dato">WhatsApp o correo</label><input id="contacto-dato" name="contacto" maxlength="120" required><p class="error" id="e-contacto"></p></div>
+    <div class="campo ancho"><label for="tarea">¿Qué tarea te consume más tiempo?</label><textarea id="tarea" name="tarea" rows="3" maxlength="1000" required></textarea><p class="error" id="e-tarea"></p></div>
+    <div class="trampa" aria-hidden="true"><label for="sitio">No completar</label><input id="sitio" name="sitio" tabindex="-1" autocomplete="off"></div>
+    <div class="campo ancho permiso"><input type="checkbox" id="permiso" name="permiso" required><label for="permiso">Acepto que Kevin use estos datos para responderme.</label><p class="error" id="e-permiso"></p></div>
+    <div class="ancho enviar"><button class="boton" type="submit">Enviar consulta</button>
+      <a class="enlace" id="wa-directo" href="https://wa.me/5493514591926" target="_blank" rel="noopener">Prefiero escribir por WhatsApp</a></div>
+    <p class="ancho aviso" id="aviso" role="status"></p>
+  </form>
+
+  <details>
+    <summary>Qué hago con tus datos</summary>
+    <p>Uso tu nombre, tu contacto y lo que me contás únicamente para responder tu consulta. No los vendo ni los comparto con fines publicitarios. Las consultas se guardan en una planilla privada de Google. Podés pedirme que te muestre, corrija o borre tus datos escribiendo a <a href="mailto:1508281@ucc.edu.ar">1508281@ucc.edu.ar</a>. La Agencia de Acceso a la Información Pública es el organismo que controla el cumplimiento de la Ley 25.326 de Protección de Datos Personales.</p>
+  </details>
+</section>
+</main>
+
+<footer><p>Kevin Agüi Manera, Córdoba, Argentina</p></footer>
+<script src="config.js"></script>
+<script src="sitio.js"></script>
+</body>
+</html>

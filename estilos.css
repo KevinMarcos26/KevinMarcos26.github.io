@@ -1,0 +1,137 @@
+:root{
+  --cielo:#EAF1FF; --papel:#FFFFFF; --tinta:#10245C; --suave:#4A5A86; --azul:#1F4FD8;
+  --marca:#FF7F1F; --tenue:#FFE3CC; --listo:#17704A; --linea:#BCCBEC; --alerta:#A3271B;
+  --titulo:"Familjen Grotesk",system-ui,sans-serif;
+  --texto:"Atkinson Hyperlegible",system-ui,sans-serif;
+  --lado:clamp(1.25rem,5vw,4.5rem);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4rem}
+body{margin:0;background:var(--cielo);color:var(--tinta);font:400 1.125rem/1.55 var(--texto)}
+h1,h2,h3,p,dl,dd,ol{margin:0}
+h1,h2,h3{font-family:var(--titulo);font-weight:700;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(2.6rem,6.2vw,4.9rem);line-height:.98}
+h2{font-size:clamp(1.8rem,3.4vw,2.75rem)}
+h3{font-size:1.35rem;letter-spacing:-.01em}
+p{max-width:62ch}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px;box-shadow:0 0 0 3px var(--marca)}
+section{padding:clamp(3.5rem,8vw,6.5rem) var(--lado)}
+.saltar{position:absolute;left:-999px;background:var(--papel);padding:.75rem 1rem;z-index:20}
+.saltar:focus{left:1rem;top:1rem}
+.con{color:var(--suave);font-size:1rem}
+
+.barra{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.85rem var(--lado);background:var(--cielo);border-bottom:1px solid var(--linea)}
+.marca{font:700 1.1rem var(--titulo);text-decoration:none}
+.barra nav{display:flex;align-items:center;gap:1.5rem}
+.barra nav a{text-decoration:none;padding:.3rem 0}
+.barra nav a:hover{text-decoration:underline}
+.barra nav .boton{padding:.55rem 1rem;font-size:1rem}
+.barra nav .boton:hover{text-decoration:none}
+
+.boton{display:inline-block;border:0;border-radius:.4rem;background:var(--marca);color:var(--tinta);font:700 1.125rem var(--texto);padding:.95rem 1.5rem;text-decoration:none;cursor:pointer}
+.boton:hover{background:#FF9A4D}
+.boton[disabled]{opacity:.6;cursor:progress}
+.enlace{padding:.85rem 0}
+
+.portada{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(2rem,5vw,5rem);align-items:center;padding-top:clamp(2.25rem,5vw,4.5rem)}
+.bajada{margin-top:1.4rem;font-size:1.25rem;max-width:40ch}
+.acciones{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;margin-top:1.8rem}
+.demo h2{font-size:1.35rem;letter-spacing:-.01em;margin-bottom:.9rem}
+.rubros{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.1rem}
+.rubros button{font:400 1rem var(--texto);color:var(--tinta);background:transparent;border:1px solid var(--tinta);border-radius:.4rem;padding:.5rem .8rem;cursor:pointer}
+.rubros button:hover{background:#fff}
+.rubros button[aria-pressed=true]{background:var(--tinta);color:#fff}
+.chat{min-height:15.5rem;display:flex;flex-direction:column;justify-content:flex-end;gap:.5rem;padding-bottom:1.1rem}
+.globo{max-width:82%;padding:.6rem .9rem;font-size:1.05rem;line-height:1.4;background:var(--papel);border-radius:.9rem .9rem .9rem .15rem;align-self:flex-start}
+.globo.bot{align-self:flex-end;background:#C3E6D2;border-radius:.9rem .9rem .15rem .9rem}
+.globo.entra{animation:entra .28s ease-out}
+@keyframes entra{from{transform:translateY(.5rem);opacity:0}}
+.nota{font-size:.95rem;color:var(--suave);margin-top:.6rem}
+
+.planilla-marco{overflow-x:auto;background:var(--papel);border:1px solid var(--linea)}
+.planilla{border-collapse:collapse;width:100%;font-size:1rem;line-height:1.35}
+.planilla caption{text-align:left;font-weight:700;padding:.6rem .75rem;background:var(--papel);border-bottom:1px solid var(--linea)}
+.planilla th,.planilla td{border:1px solid var(--linea);text-align:left;padding:.55rem .75rem;vertical-align:top}
+.planilla tr>*:first-child{border-left:0}.planilla tr>*:last-child{border-right:0}
+.planilla tbody td{border-bottom:0;height:3.7rem}
+.planilla th{font-weight:400;color:var(--suave);background:#F4F7FF}
+.planilla td.llena{background:var(--tenue);animation:marca 1.1s ease-out forwards}
+@keyframes marca{0%,45%{background:var(--tenue)}100%{background:var(--papel)}}
+
+.calculadora{background:var(--tinta);color:#fff;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(2rem,6vw,6rem);align-items:end}
+.calculadora h2+p{margin:.9rem 0 1.8rem}
+.control{display:grid;grid-template-columns:1fr auto;gap:.2rem 1rem;margin-top:1.3rem}
+.control output{font:700 1.35rem var(--titulo);color:var(--marca);font-variant-numeric:tabular-nums}
+.control input{grid-column:1/-1;width:100%;height:2.2rem;accent-color:var(--marca);cursor:pointer}
+.calculadora :focus-visible{outline-color:#fff}
+.resultado p:first-child{font:600 1.6rem/1.1 var(--titulo)}
+.resultado strong{display:block;font-size:clamp(3.4rem,8vw,6rem);line-height:.95;letter-spacing:-.03em;color:var(--marca);font-variant-numeric:tabular-nums}
+.resultado p+p{margin:1rem 0 1.6rem;max-width:42ch}
+
+.servicios dl{margin-top:2.2rem}
+.servicios dl>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:.5rem clamp(1.5rem,5vw,5rem);padding:1.6rem 0;border-top:1px solid var(--linea)}
+.servicios dt{font:700 1.6rem/1.12 var(--titulo);letter-spacing:-.015em}
+.servicios .con{margin-top:.4rem}
+
+.trabajos{background:var(--papel)}
+.principal{margin-top:2rem;padding:clamp(1.5rem,4vw,3rem);background:var(--azul);color:#fff}
+.principal h3{font-size:clamp(1.6rem,3vw,2.3rem);margin-bottom:.9rem}
+.principal .con{color:#fff}
+.trabajos .con{margin-top:.8rem}
+.otros{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.5rem,4vw,3.5rem);margin-top:2.6rem}
+.otros h3{margin-bottom:.6rem}
+
+.proceso ol{list-style:none;counter-reset:paso;padding:0;margin-top:2.2rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.5rem,4vw,3.5rem)}
+.proceso li{counter-increment:paso}
+.proceso li::before{content:counter(paso);font:700 2.6rem/1 var(--titulo)}
+.proceso h3{margin:.5rem 0}
+
+.sobre{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:1.8rem clamp(1.5rem,5vw,5rem);align-items:center;padding-top:0}
+.sobre img{display:block;width:100%;max-width:25rem;height:auto}
+.sobre h2{margin-bottom:1.2rem}
+.sobre p+p{margin-top:1rem}
+
+.contacto{background:var(--papel)}
+.contacto>h2{max-width:26ch}
+.contacto>h2+p{margin:1rem 0 1.8rem}
+.propia{table-layout:fixed;min-width:44rem}
+.propia td{overflow-wrap:anywhere}
+.propia tbody tr{background:#FFF3E8}
+.propia tr.lista{background:#DDF1E6}
+#formulario{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.3rem 1.5rem;margin-top:2rem}
+.ancho{grid-column:1/-1}
+.campo label{display:block;margin-bottom:.35rem;font-weight:700}
+.campo input:not([type=checkbox]),.campo textarea{width:100%;font:400 1.125rem/1.4 var(--texto);color:var(--tinta);background:var(--papel);border:1px solid var(--suave);border-radius:.4rem;padding:.7rem .8rem}
+.campo textarea{resize:vertical}
+[aria-invalid=true]{border-color:var(--alerta)!important}
+.error{color:var(--alerta);font-size:1rem;margin-top:.3rem}
+.error:empty{display:none}
+.permiso{display:grid;grid-template-columns:auto 1fr;gap:0 .7rem;align-items:center}
+.permiso input{width:1.35rem;height:1.35rem;accent-color:var(--tinta);margin:0}
+.permiso label{margin:0;font-weight:400}
+.permiso .error{grid-column:1/-1}
+.trampa{position:absolute;left:-9999px}
+.enviar{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center}
+.aviso{font-weight:700}
+.aviso.bien{color:var(--listo)}.aviso.mal{color:var(--alerta)}
+details{margin-top:2.2rem;border-top:1px solid var(--linea);padding-top:1.1rem}
+summary{cursor:pointer}
+details p{margin-top:.7rem;font-size:1rem}
+footer{padding:1.6rem var(--lado);background:var(--tinta);color:#fff;font-size:1rem}
+
+@media (max-width:900px){
+  .portada,.calculadora,.sobre,.servicios dl>div{grid-template-columns:minmax(0,1fr)}
+  .otros,.proceso ol,#formulario{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:560px){
+  .barra nav{gap:1rem}
+  .barra nav a:not(:last-child){display:none}
+  .planilla th,.planilla td{padding:.5rem .55rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .globo.entra,.planilla td.llena{animation:none}
+  .planilla td.llena{background:var(--papel)}
+}
