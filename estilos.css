@@ -10,7 +10,7 @@ html{scroll-behavior:smooth;scroll-padding-top:4rem}
 body{margin:0;background:var(--cielo);color:var(--tinta);font:400 1.125rem/1.55 var(--texto)}
 h1,h2,h3,p,dl,dd,ol{margin:0}
 h1,h2,h3{font-family:var(--titulo);font-weight:700;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
-h1{font-size:clamp(2.6rem,6.2vw,4.9rem);line-height:.98}
+h1{font-size:clamp(2.4rem,5vw,4.1rem);line-height:1}
 h2{font-size:clamp(1.8rem,3.4vw,2.75rem)}
 h3{font-size:1.35rem;letter-spacing:-.01em}
 p{max-width:62ch}
@@ -91,6 +91,10 @@ section{padding:clamp(3.5rem,8vw,6.5rem) var(--lado)}
 .sobre{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:1.8rem clamp(1.5rem,5vw,5rem);align-items:center;padding-top:0}
 .sobre img{display:block;width:100%;max-width:25rem;height:auto}
 .sobre h2{margin-bottom:1.2rem}
+.sobre h3{margin:1.6rem 0 .6rem}
+.titulos{margin:0 0 1.4rem;padding-left:1.2rem}
+.titulos li{margin:.35rem 0}
+.portada .bajada{max-width:46ch}
 .sobre p+p{margin-top:1rem}
 
 .contacto{background:var(--papel)}
