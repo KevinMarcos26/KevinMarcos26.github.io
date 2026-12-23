@@ -8,6 +8,12 @@
 - Asistentes con IA para WhatsApp y para consultar documentos propios, con Claude, OpenAI y Gemini
 - Tableros y ciencia de datos con Python, SQL, Looker Studio y Power BI
 
+## Trabajos
+- Portafolio de 104 automatizaciones con n8n en producción (anonimizadas), con diagramas interactivos: https://kevinmarcos26.github.io/n8n-portfolio/
+- Asistentes con IA que consultan miles de normas tributarias, contables y laborales, con servidor MCP en n8n y actualización mensual automática.
+- Agentes de contenido para LinkedIn y YouTube: tendencias, redacción, revisión, aprobación y publicación.
+- Cobranza y seguimiento de clientes por WhatsApp conectados al CRM.
+
 ## Cómo trabaja
 Primera llamada de 20 minutos sin costo. Después propone una mejora puntual, con alcance y precio definidos antes de empezar.
 
