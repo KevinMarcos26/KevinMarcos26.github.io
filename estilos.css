@@ -97,6 +97,10 @@ section{padding:clamp(3.5rem,8vw,6.5rem) var(--lado)}
 .portada .bajada{max-width:46ch}
 .sobre p+p{margin-top:1rem}
 
+.preguntas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:1.8rem clamp(1.5rem,5vw,5rem);padding-top:0}
+.preguntas h3{margin-bottom:.4rem}
+.preguntas p+h3{margin-top:1.7rem}
+
 .contacto{background:var(--papel)}
 .contacto>h2{max-width:26ch}
 .contacto>h2+p{margin:1rem 0 1.8rem}
@@ -132,7 +136,7 @@ footer h2{font-size:1.6rem}
 footer :focus-visible{outline-color:#fff}
 
 @media (max-width:900px){
-  .portada,.calculadora,.sobre,.servicios dl>div{grid-template-columns:minmax(0,1fr)}
+  .portada,.calculadora,.sobre,.preguntas,.servicios dl>div{grid-template-columns:minmax(0,1fr)}
   .otros,.proceso ol,#formulario{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:560px){
